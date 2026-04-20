@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | MonSite</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Nos Services</h1>
+      <p>Découvrez tout ce que nous proposons pour vous accompagner.</p>
+    </section>
+
+    <section class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <h3>Développement Web</h3>
+        <p>Création de sites web modernes, responsives et performants adaptés à vos besoins.</p>
+        <span class="price">À partir de 500€</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Applications Mobile</h3>
+        <p>Développement d'applications iOS et Android pour atteindre vos clients partout.</p>
+        <span class="price">À partir de 1200€</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Design UI/UX</h3>
+        <p>Conception d'interfaces intuitives et esthétiques qui améliorent l'expérience utilisateur.</p>
+        <span class="price">À partir de 300€</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">☁️</div>
+        <h3>Hébergement Cloud</h3>
+        <p>Solutions d'hébergement sécurisées et évolutives pour votre activité en ligne.</p>
+        <span class="price">À partir de 29€/mois</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔒</div>
+        <h3>Cybersécurité</h3>
+        <p>Audit et protection de vos systèmes contre les menaces numériques.</p>
+        <span class="price">Sur devis</span>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>Conseil & Stratégie</h3>
+        <p>Accompagnement stratégique pour optimiser votre transformation numérique.</p>
+        <span class="price">Sur devis</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MonSite. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>

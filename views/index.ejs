@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | MonSite</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/nav') %>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Bienvenue sur MonSite</h1>
+      <p>Nous sommes ravis de vous accueillir. Découvrez nos services et n'hésitez pas à nous contacter.</p>
+      <a href="/services" class="btn">Découvrir nos services</a>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Rapidité</h3>
+        <p>Des solutions performantes et optimisées pour votre succès.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💡</div>
+        <h3>Innovation</h3>
+        <p>Des idées créatives et des technologies modernes à votre service.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤝</div>
+        <h3>Confiance</h3>
+        <p>Un partenariat durable basé sur la transparence et la qualité.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 MonSite. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
